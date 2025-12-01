@@ -61,7 +61,6 @@ void Game::run() {
                 board_->printBoard(true);
                 gameOver = true;
             }
-
         }
         else if (cmd == "f") {
             if (tokens.size() != 3) {

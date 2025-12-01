@@ -12,7 +12,6 @@ Board::Board(int rows, int cols, int mines)
     calculateAdjacentMines();
 }
 
-
 void Board::printBoard(bool hideMines) const {
     cout << "\n    ";
     for (int c = 0; c < cols_; c++) cout << (c + 1) << " ";
